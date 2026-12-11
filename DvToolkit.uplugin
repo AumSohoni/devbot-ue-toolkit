@@ -1,0 +1,21 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "0.1.0",
+	"FriendlyName": "Dev Toolkit",
+	"Description": "Blueprint-friendly C++ helpers for Unreal Engine 5.",
+	"Category": "Utility",
+	"CreatedBy": "Aum Sohoni",
+	"CreatedByURL": "https://github.com/AumSohoni",
+	"DocsURL": "https://github.com/AumSohoni/devbot-ue-toolkit#readme",
+	"CanContainContent": false,
+	"IsBetaVersion": true,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "DvToolkit",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

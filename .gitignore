@@ -1,0 +1,25 @@
+# Unreal build artifacts
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Builds/
+
+# Generated project files
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vs/
+.idea/
+.vscode/
+
+# Never commit engine-local config
+Config/WindowsEditor/
+Config/*Local*.ini
+
+# OS
+.DS_Store
+Thumbs.db
